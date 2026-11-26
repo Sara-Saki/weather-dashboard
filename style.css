@@ -1,0 +1,93 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 100%;
+    color: rgb(38, 88, 121);
+    font-weight: 500;
+    text-align: center;
+}
+
+body{
+    background-image: url(assests/Bg.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+#full-box{
+    width: 400px;
+    height: 500px;
+    background-color: #ffffff;
+    border-radius: 50px;
+    outline: 5px;
+    border-style: solid;
+    border-color: rgba(38, 88, 121, 0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#search-bar{
+    width: 90%;
+    margin: 0 auto;
+    padding-top: none;
+    padding-bottom: 20px;
+    border-color: rgba(38, 88, 121, 0.5);
+}
+
+#search-input{
+    border-color: rgba(38, 88, 121, 0.1);
+    border-radius: 5px;
+}
+
+#search-go{
+    border-color: rgba(38, 88, 121, 0.2);
+    border-radius: 5px;
+    background-color: #ffffff;
+    font-size: 15px;
+    size: 20px;
+}
+
+#temp-block{
+    padding-top: none;
+    margin-top: none;
+    padding-bottom: 15px;
+    border-bottom: solid;
+    border-top: solid;
+    border-color: rgba(38, 88, 121, 0.5);
+    margin-bottom: 10px;
+}
+
+#detail-row{
+    border-bottom: solid;
+    border-color: rgba(38, 88, 121, 0.5);
+    padding-bottom: 15px;
+}
+
+.detail{
+    font-weight: 400;
+    color: rgba(38, 88, 121, 0.9);
+}
+
+.hidden{
+    padding-top: 15px;
+    font-weight: 400;
+    color: rgba(38, 88, 121, 0.5);
+    font-size: 15px;
+    display: none;
+}
+
+#content{
+    width: 100%;
+}
+
+#weather-card{
+    width: 80%;
+    margin: 0 auto;
+}

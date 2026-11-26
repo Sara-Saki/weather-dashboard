@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main id="full-box">
+        <div id="content">
+            <form id="search-bar">
+                <span>🔍</span>
+                <input type="text" id="search-input" placeholder="Enter city..." size="15">
+                <button type="submit" id="search-go">Go</button>
+            </form>
+
+            <section id="weather-card" class="hidden">
+
+                <div id="temp-block">
+                    <img id="icon" src="" alt="">
+                    <p id="temp-p">22°C</p>
+                    <p id="place">Berlin, DE</p>
+                    <p id="temp-type">Clear sky</p>
+                </div>
+
+                <div id="detail-row">
+                    <p class="detail"><span>💧</span> Humidity <span id="hum">65%</span></p>
+                    <p class="detail"><span>💨</span> Wind <span id="wind">12 km/h</span></p>
+                    <p class="detail"><span>🌡️</span> Feels like <span id="feel">20°C</span></p>
+                </div>
+
+            </section>
+
+            <p class="hidden" id="loading-hidden">Loading…</p>
+            <p class="hidden" id="error-hidden">City not found</p>
+
+        </div>
+    </main>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
